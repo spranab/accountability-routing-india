@@ -1,0 +1,56 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "accountability-routing"
+version = "0.5.0"
+description = "A symptom-checker framework for Indian public-service delivery: cross-channel divergence between CAG performance audits and Rajya Sabha parliamentary questions."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "CC-BY-SA-4.0" }
+keywords = [
+  "accountability",
+  "india",
+  "cag",
+  "parliamentary-questions",
+  "civic-tech",
+  "open-government-data",
+  "audit",
+  "public-service-delivery",
+  "symptom-checker",
+]
+authors = [
+  { name = "Pranab Sarkar" },
+]
+
+dependencies = [
+  "requests>=2.31",
+  "beautifulsoup4>=4.12",
+  "pdfplumber>=0.11",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+  "ruff>=0.6",
+]
+
+[project.urls]
+Homepage = "https://github.com/spranab/accountability-routing-india"
+Repository = "https://github.com/spranab/accountability-routing-india"
+Paper = "https://zenodo.org/"
+Roadmap = "https://github.com/spranab/accountability-routing-india/blob/main/papers/assurance-divergence/roadmap.md"
+"Bug Tracker" = "https://github.com/spranab/accountability-routing-india/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["ingest*", "analysis*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W", "B", "UP"]
+ignore = ["E501"]

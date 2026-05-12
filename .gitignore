@@ -1,0 +1,71 @@
+# Secrets — never commit
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+secrets/
+
+# Local tooling config (project-specific MCP servers, tracker DB, etc.)
+.mcp.json
+.tracker.db
+.tracker.db-shm
+.tracker.db-wal
+.claude/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter / IDE
+.ipynb_checkpoints/
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Data: commit derived artifacts; do not commit raw scraped PDFs
+# CAG raw PDFs are recoverable from cag.gov.in via listing.jsonl
+data/raw/cag/*.pdf
+data/raw/cag/*.PDF
+
+# Local scratchpad / external-tool dumps (not research artifacts)
+chatgpt
+
+# Generic large binary scrape outputs — allow paper PDFs explicitly
+*.pdf
+!papers/**/*.pdf
+!data/raw/cag/listing.jsonl
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
