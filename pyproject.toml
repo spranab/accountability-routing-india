@@ -39,7 +39,7 @@ dev = [
 [project.urls]
 Homepage = "https://github.com/spranab/accountability-routing-india"
 Repository = "https://github.com/spranab/accountability-routing-india"
-Paper = "https://zenodo.org/"
+Paper = "https://doi.org/10.5281/zenodo.20131026"
 Roadmap = "https://github.com/spranab/accountability-routing-india/blob/main/papers/assurance-divergence/roadmap.md"
 "Bug Tracker" = "https://github.com/spranab/accountability-routing-india/issues"
 

@@ -10,7 +10,9 @@ This repository accompanies the Zenodo paper:
 
 > Sarkar, P. (May 2026). *Accountability Routing: A Symptom-Checker Framework for Indian Public-Service Delivery — A v0.5 backward pre-registered baseline using CAG performance audits and Rajya Sabha parliamentary-question metadata.* Zenodo. ORCID: 0009-0009-8683-1481.
 
-DOI: *(to be assigned on first Zenodo release)*
+**Concept DOI:** [10.5281/zenodo.20131026](https://doi.org/10.5281/zenodo.20131026) (series-level — always resolves to the latest version)
+
+**v0.5 version DOI:** [10.5281/zenodo.20131083](https://doi.org/10.5281/zenodo.20131083)
 
 ## What v0.5 implements
 
@@ -127,13 +129,13 @@ Issues and PRs welcome. Contributions that fit the v1.0 roadmap (especially: OCR
   month        = may,
   publisher    = {Zenodo},
   version      = {v0.5},
-  doi          = {10.5281/zenodo.XXXXXXX},
-  url          = {https://github.com/spranab/accountability-routing-india},
+  doi          = {10.5281/zenodo.20131026},
+  url          = {https://doi.org/10.5281/zenodo.20131026},
   orcid        = {0009-0009-8683-1481},
 }
 ```
 
-DOI will be assigned on first Zenodo release.
+The concept DOI `10.5281/zenodo.20131026` is the permanent series-level citation; it always resolves to the latest published version (v0.5 → v1.0 → v2.0).
 
 ## Contact
 
